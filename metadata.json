@@ -1,0 +1,7 @@
+{
+  "name": "PixelStyle Try-On",
+  "description": "A retro-styled virtual dressing room application allowing users to upload a person and clothing item to generate a virtual try-on result using Gemini AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
